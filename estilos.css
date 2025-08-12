@@ -1,0 +1,15 @@
+body { 
+margin: 0; 
+overflow: hidden; 
+background-color: rgb(64, 64, 104);
+
+}
+        
+canvas {
+    display: block;
+ }
+ 
+h1 {
+color: rgb(235, 227, 139);
+font-size: small;
+}
